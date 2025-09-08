@@ -48,12 +48,13 @@ If all went well, you should now see PHPCompatibility listed again in the list o
 1. First run `phpcs --config-show` to check which path(s) are currently registered with PHP CodeSniffer for external standards.
 2. Check in the below table what the new path for PHPCompatibility will be - the path should point to the root directory of your PHPCompatibility install (not to the sub-directory of the same name):
 
-    Install type | Old path | New path
-    ------------ | -------- | ---------
-    Composer     | `vendor/wimg` | `vendor/phpcompatibility/php-compatibility`
-    Unzipped release to arbitrary directory | `path/to/dir/abovePHPCompatibility` | `path/to/dir/abovePHPCompatibility/PHPCompatibility`
-    Git checkout | `path/to/dir/abovePHPCompatibility` | `path/to/dir/abovePHPCompatibility/PHPCompatibility`
-    PEAR         | If the old install instruction has been followed, not registered. | `path/to/PHPCompatibility`
+    | Install type                            | Old path                                                          | New path                                             |
+    |-----------------------------------------|-------------------------------------------------------------------|------------------------------------------------------|
+    | Composer                                | `vendor/wimg`                                                     | `vendor/phpcompatibility/php-compatibility`          |
+    | Unzipped release to arbitrary directory | `path/to/dir/abovePHPCompatibility`                               | `path/to/dir/abovePHPCompatibility/PHPCompatibility` |
+    | Git checkout                            | `path/to/dir/abovePHPCompatibility`                               | `path/to/dir/abovePHPCompatibility/PHPCompatibility` |
+    | PEAR                                    | If the old install instruction has been followed, not registered. | `path/to/PHPCompatibility`                           |
+
 
     > **Side-note**:
     >
@@ -81,10 +82,10 @@ If all went well, you should now see PHPCompatibility listed again in the list o
 
 The path to the `phpcs` script has changed in PHPCS 3.x which will impact how you call PHPCS.
 
-Version | PHPCS 2.x | PHPCS 3.x
-------- | --------- | ---------
-Generic `phpcs` Command | `path/to/PHP_CodeSniffer/scripts/phpcs ....` | `path/to/PHP_CodeSniffer/bin/phpcs ....`
-Composer command | `vendor/bin/phpcs ...` | `vendor/bin/phpcs ...`
+| Version                 | PHPCS 2.x                                    | PHPCS 3.x                                |
+|-------------------------|----------------------------------------------|------------------------------------------|
+| Generic `phpcs` Command | `path/to/PHP_CodeSniffer/scripts/phpcs ....` | `path/to/PHP_CodeSniffer/bin/phpcs ....` |
+| Composer command        | `vendor/bin/phpcs ...`                       | `vendor/bin/phpcs ...`                   |
 
 So, for Composer users, nothing changes. For everyone else, you may want to add the `path/to/PHP_CodeSniffer/bin/phpcs` path to your PATH environment variable or adjust any scripts - like build scripts - which call PHPCS.
 
