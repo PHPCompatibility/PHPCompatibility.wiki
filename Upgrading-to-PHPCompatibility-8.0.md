@@ -1,5 +1,18 @@
 **IMPORTANT**: The PHPCompatibility 8.0 release contains a **breaking change**. Please read the below information carefully before upgrading!
 
+## Table of contents
+
+- [Highlighted Breaking Changes](#highlighted-breaking-changes)
+- [Upgrade instructions](#upgrade-instructions)
+    * [Before upgrading](#before-upgrading)
+    * [Upgrading: re-registering PHPCompatibility with PHP CodeSniffer](#upgrading-re-registering-phpcompatibility-with-php-codesniffer)
+        + [Using a Composer plugin](#using-a-composer-plugin)
+        + [Manually re-registering PHPCompatibility](#manually-re-registering-phpcompatibility)
+    * [Upgrading to PHPCS 3.x](#upgrading-to-phpcs-3x)
+    * [Upgrading a Travis build script](#upgrading-a-travis-build-script)
+
+## Highlighted Breaking Changes
+
 The directory layout of the PHPCompatibility standard has been changed for improved compatibility with Composer.
 This means that the PHPCompatibility standard no longer extends from the root directory of the repository, but now lives in its own subdirectory `/PHPCompatibility`.
 
@@ -11,7 +24,7 @@ There are two things you will need to be aware of:
 
 Please follow the below upgrade instructions carefully. This should be a one-time only action.
 
-### Upgrade instructions
+## Upgrade instructions
 
 ### Before upgrading
 
