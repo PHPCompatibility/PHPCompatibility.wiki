@@ -1,5 +1,13 @@
 **IMPORTANT**: The PHPCompatibility 9.0 release contains **breaking changes**. Please read the below information carefully before upgrading!
 
+## Table of contents
+
+- [Highlighted Changes](#highlighted-changes)
+- [Upgrade instructions](#upgrade-instructions)
+    * [Overview of all the sniff renames:](#overview-of-all-the-sniff-renames)
+
+## Highlighted Changes
+
 All sniffs have been placed in meaningful categories and a number of sniffs have been renamed to have more consistent, meaningful and future-proof names.
 
 Both the `PHPCompatibilityJoomla` [[GH][gh-phpcompat-joomla] | [Packagist][packagist-phpcompat-joomla]] as well as the `PHPCompatibilityWP` [[GH][gh-phpcompat-wp] | [Packagist][packagist-phpcompat-wp]] rulesets have already been adjusted for this change and have released a new version which is compatible with this version of PHPCompatibility.
@@ -25,7 +33,7 @@ If your project uses one of these polyfills, please consider using these special
 [packagist-phpcompat-wp]:             https://packagist.org/packages/phpcompatibility/phpcompatibility-wp
 
 
-### Upgrade instructions
+## Upgrade instructions
 
 * If you have `<exclude name="..."/>` directives in your own project's custom ruleset which relate to sniffs from the PHPCompatibility library, you will need to update your ruleset to use the new sniff names.
 * If you use the new [PHPCS 3.2+ inline annotations][phpcs-3.2.0-release], i.e. `// phpcs:ignore Standard.Category.SniffName`, in combination with PHPCompatibility sniff names, you will need to update these annotations.
