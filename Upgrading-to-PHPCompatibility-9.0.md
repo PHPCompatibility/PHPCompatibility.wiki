@@ -4,7 +4,7 @@
 
 - [Highlighted Changes](#highlighted-changes)
 - [Upgrade instructions](#upgrade-instructions)
-    * [Overview of all the sniff renames:](#overview-of-all-the-sniff-renames)
+    * [Overview of all the sniff renames](#overview-of-all-the-sniff-renames)
 
 ## Highlighted Changes
 
@@ -19,13 +19,11 @@ If your project uses one of these polyfills, please consider using these special
 [polyfills-password_compat]:          https://github.com/ircmaxell/password_compat
 [polyfills-paragonie]:                https://github.com/paragonie?utf8=?&q=polyfill
 [polyfills-symfony]:                  https://github.com/symfony?utf8=?&q=polyfill
-[gh-phpcompat-all]:                   https://github.com/PHPCompatibility/PHPCompatibilityAll
 [gh-phpcompat-joomla]:                https://github.com/PHPCompatibility/PHPCompatibilityJoomla
 [gh-phpcompat-paragonie]:             https://github.com/PHPCompatibility/PHPCompatibilityParagonie
 [gh-phpcompat-passwordcompat]:        https://github.com/PHPCompatibility/PHPCompatibilityPasswordCompat
 [gh-phpcompat-symfony]:               https://github.com/PHPCompatibility/PHPCompatibilitySymfony
 [gh-phpcompat-wp]:                    https://github.com/PHPCompatibility/PHPCompatibilityWP
-[packagist-phpcompat-all]:            https://packagist.org/packages/phpcompatibility/phpcompatibility-all
 [packagist-phpcompat-joomla]:         https://packagist.org/packages/phpcompatibility/phpcompatibility-joomla
 [packagist-phpcompat-paragonie]:      https://packagist.org/packages/phpcompatibility/phpcompatibility-paragonie
 [packagist-phpcompat-passwordcompat]: https://packagist.org/packages/phpcompatibility/phpcompatibility-passwordcompat
@@ -35,13 +33,13 @@ If your project uses one of these polyfills, please consider using these special
 
 ## Upgrade instructions
 
-* If you have `<exclude name="..."/>` directives in your own project's custom ruleset which relate to sniffs from the PHPCompatibility library, you will need to update your ruleset to use the new sniff names.
-* If you use the new [PHPCS 3.2+ inline annotations][phpcs-3.2.0-release], i.e. `// phpcs:ignore Standard.Category.SniffName`, in combination with PHPCompatibility sniff names, you will need to update these annotations.
-* If you use neither of the above, you should be fine and upgrading should be painless.
+- If you have `<exclude name="..."/>` directives in your own project's custom ruleset which relate to sniffs from the PHPCompatibility library, you will need to update your ruleset to use the new sniff names.
+- If you use the new [PHPCS 3.2+ inline annotations][phpcs-3.2.0-release], i.e. `// phpcs:ignore Standard.Category.SniffName`, in combination with PHPCompatibility sniff names, you will need to update these annotations.
+- If you use neither of the above, you should be fine and upgrading should be painless.
 
 [phpcs-3.2.0-release]:       https://github.com/PHPCSStandards/PHP_CodeSniffer/releases/3.2.0
 
-### Overview of all the sniff renames:
+### Overview of all the sniff renames
 
 | Old Category.SniffName                              | New Category.SniffName                                            |
 |-----------------------------------------------------|-------------------------------------------------------------------|

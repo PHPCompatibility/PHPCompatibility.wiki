@@ -1,4 +1,4 @@
-# Welcome to the PHPCompatibility wiki!
+# Welcome to the PHPCompatibility wiki
 
 This wiki contains the upgrade guides for major releases of PHPCompatibility:
 

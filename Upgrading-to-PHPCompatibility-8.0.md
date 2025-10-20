@@ -19,8 +19,8 @@ This means that the PHPCompatibility standard no longer extends from the root di
 This release also bring compatibility with PHPCS 3.x to the PHPCompatibility standard.
 
 There are two things you will need to be aware of:
-* The path to the PHPCompatibility standard has changed.
-* If you intend to upgrade to PHPCS 3.x, the path to the `phpcs` script has changed (upstream change).
+- The path to the PHPCompatibility standard has changed.
+- If you intend to upgrade to PHPCS 3.x, the path to the `phpcs` script has changed (upstream change).
 
 Please follow the below upgrade instructions carefully. This should be a one-time only action.
 
@@ -106,8 +106,8 @@ So, for Composer users, nothing changes. For everyone else, you may want to add 
 ### Upgrading a Travis build script
 
 If you run PHPCompatibility against your code as part of your Travis build:
-* If you use Composer to install PHP CodeSniffer and PHPCompatibility on the travis image and you've made the above mentioned changes, your build should pass again.
-* If you use `git clone` to install PHP CodeSniffer and PHPCompatibility on the travis image, your build will fail until you make the following changes:
+- If you use Composer to install PHP CodeSniffer and PHPCompatibility on the travis image and you've made the above mentioned changes, your build should pass again.
+- If you use `git clone` to install PHP CodeSniffer and PHPCompatibility on the travis image, your build will fail until you make the following changes:
     1. Check which branch of PHPCS is being checked out. If you previously fixed this to a pre-PHPCS 3.x branch or tag, you can now change this (back) to `master` or a PHPCS 3 tag.
     2. Check to which path PHPCompatibility is being cloned and adjust the path if necessary.
     3. Adjust the `phpcs --config-set installed_paths` command as described above to point to the root of the cloned PHPCompatibility repo.
