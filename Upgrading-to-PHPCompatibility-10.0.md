@@ -196,10 +196,12 @@ A number of error codes have changed due to PHP itself changing the name of func
 
 There have also been a few error code changes due to changes in sniff functionality.
 
-| Sniff name                                                          | Old error code     | New error code       |
-|---------------------------------------------------------------------|--------------------|----------------------|
-| `PHPCompatibility.FunctionDeclarations.NewReturnTypeDeclarations`   | `NullableMixed`    | `NonStandaloneMixed` |
-| `PHPCompatibility.FunctionUse.OptionalToRequiredFunctionParameters` | `*SoftRecommended` | `*SoftRequired`      |
+| Sniff name                                                          | Old error code                   | New error code           |
+|---------------------------------------------------------------------|----------------------------------|--------------------------|
+| `PHPCompatibility.FunctionDeclarations.NewReturnTypeDeclarations`   | `NullableMixed`                  | `NonStandaloneMixed`     |
+| `PHPCompatibility.FunctionUse.OptionalToRequiredFunctionParameters` | `*SoftRecommended`               | `*SoftRequired`          |
+| `PHPCompatibility.TypeCasts.RemovedTypeCasts`                       | `t_unset_castDeprecatedRemoved`  | `unsetDeprecatedRemoved` |
+| `PHPCompatibility.TypeCasts.RemovedTypeCasts`                       | `t_double_castDeprecatedRemoved` | `realDeprecatedRemoved`  |
 
 In addition to that, the following error codes have been split:
 
