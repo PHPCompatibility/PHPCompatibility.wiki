@@ -22,6 +22,7 @@
     * [Changed Error Codes [1]](#changed-error-codes-1)
     * [Changed Error Codes [2]](#changed-error-codes-2)
 - [All classes are now `final`](#all-classes-are-now-final)
+- [All class constants are now `private`](#all-class-constants-are-now-private)
 - [Other](#other)
 
 
@@ -35,7 +36,9 @@
     * The [Composer PHPCS plugin] to register the standard with PHP_CodeSniffer.
     * [PHPCSUtils], a library of utility function for PHP_CodeSniffer.
 - All PHPCompatibility sniffs are now `final` classes.
-- All sniffs are now compatible with PHP_CodeSniffer 3.x as well as 4.0.
+- All sniffs are now compatible with PHP_CodeSniffer 4.x.
+- Support for PHP_CodeSniffer < 4.0 has been dropped.
+- Support for PHP < 7.2 has been dropped.
 
 Please follow the below upgrade instructions carefully. This should be a one-time only action.
 
@@ -95,6 +98,7 @@ The following sniffs have been removed without (direct) replacement:
 - `PHPCompatibility.Keywords.ForbiddenNamesAsInvokedFunctions`
 - `PHPCompatibility.Keywords.ForbiddenNamesAsDeclared`
 - `PHPCompatibility.Upgrade.LowPHPCS`
+- `PHPCompatibility.Upgrade.LowPHP`
 
 Any references to these sniffs, whether from within a ruleset or in ignore annotations, should be removed.
 
@@ -216,6 +220,11 @@ In addition to that, the following error codes have been split:
 | `PHPCompatibility.FunctionDeclarations.NewParamTypeDeclarations`         | `InvalidTypeHintFound`   | `InvalidTypeHintFound` and `InvalidLongTypeFound` |
 | `PHPCompatibility.Classes.NewTypedProperties`                            | `InvalidType`            | `InvalidType` and `InvalidLongType`               |
 
+### Removed Error Codes
+
+Lastly, the following error codes have been removed, while the sniffs themselves remain:
+* `PHPCompatibility.Miscellaneous.RemovedAlternativePHPTags.ASPOpenTagFound`
+
 
 ## All classes are now `final`
 
@@ -231,9 +240,18 @@ On the other hand, the sniff can do a preliminary check on certain data and defe
 
 If this change causes you insurmountable problems, please open an issue in the repo to request for a class to become non-`final` and explain your use case. Each such issue will be evaluated on its own merits.
 
+
+## All class constants are now `private`
+
+All sniff class constants are now `private`. None of them were ever intended for public access anyway, but the visibility couldn't previously be declared due to the PHP 5.4 minimum.
+
+
 ## Other
 
-Please read the [changelog](https://github.com/PHPCompatibility/PHPCompatibility/blob/HEAD/CHANGELOG.md#1000-alpha1---2025-10-21) carefully before upgrading.
+Please read the associated changelogs carefully before upgrading:
+* [Changelog 10.0.0-alpha1](https://github.com/PHPCompatibility/PHPCompatibility/blob/HEAD/CHANGELOG.md#1000-alpha1---2025-10-21)
+* [Changelog 10.0.0-alpha2](https://github.com/PHPCompatibility/PHPCompatibility/blob/HEAD/CHANGELOG.md#1000-alpha2---2025-11-28)
+* [Changelog 10.0.0-alpha3](https://github.com/PHPCompatibility/PHPCompatibility/blob/HEAD/CHANGELOG.md#1000-alpha3---2026-11-17)
 
 This release contains **_lots_** of bugfixes, so if you'd previously ignored certain issues, either from the ruleset or using the PHPCS selective ignore annotations, because of bugs in sniffs, please review your ignore annotations using the `--ignore-annotations` CLI option and/or re-enable those sniffs.
 
